@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+models/
+*.mp4
+*.avi
+*.mkv
+_smoke.*
+_bg.*
